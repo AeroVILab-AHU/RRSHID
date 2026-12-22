@@ -63,5 +63,5 @@ If RRSHID is useful or relevant to your research, please kindly recognize our co
 ```
 
 ## License
-Licensed under a [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/) for Non-commercial use only.
-Any commercial use should get formal permission first.
+
+Original work in this repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party code, data, and other materials remain subject to their respective licenses.
