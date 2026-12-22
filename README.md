@@ -1,5 +1,7 @@
 # Real-World Remote Sensing Image Dehazing: Benchmark and Baseline
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 
 
 This is the official Pytorch/Pytorch implementation of the paper: <br/>
